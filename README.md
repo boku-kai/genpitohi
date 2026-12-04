@@ -1,0 +1,58 @@
+# 玄秘塔碑
+
+柳公権　唐　楷書（中国）
+
+この作品の、パブリックドメインの画像を集めたものです。書のお手本として見たり、臨書や研究に使ったりできます。
+
+## 画像
+
+| ファイル | 説明 | 作者・所蔵 | 権利 | 出典 |
+|---|---|---|---|---|
+| [images/01.jpg](images/01.jpg) | Signature of Liu Gonquan. | 柳公权 | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E6%9F%B3%E5%85%AC%E6%9D%83%E7%BD%B2%E5%90%8D%EF%BC%88%E7%8E%84%E7%A7%98%E5%A1%94%E7%A2%91%EF%BC%89.jpg) |
+| [images/02.jpg](images/02.jpg) | ​柳公权《玄秘塔碑》“街”字。 | 柳公权 | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E7%8E%84%E7%A7%98%E5%A1%94%E7%A2%91_%E8%A1%97.jpg) |
+| [images/03.jpg](images/03.jpg) | ​柳公权《玄秘塔碑》“天”字。 | 柳公权 | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E7%8E%84%E7%A7%98%E5%A1%94%E7%A2%91_%E5%A4%A9.jpg) |
+| [images/04.jpg](images/04.jpg) | ​柳公权《玄秘塔碑》“東”字。 | 柳公权 | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E7%8E%84%E7%A7%98%E5%A1%94%E7%A2%91_%E6%9D%B1.jpg) |
+| [images/05.jpg](images/05.jpg) | ​柳公权《玄秘塔碑》“者”字。 | 柳公权 | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E7%8E%84%E7%A7%98%E5%A1%94%E7%A2%91_%E8%80%85.jpg) |
+| [images/06.jpg](images/06.jpg) | ​柳公权《玄秘塔碑》“家”字。 | 柳公权 | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E7%8E%84%E7%A7%98%E5%A1%94%E7%A2%91_%E5%AE%B6.jpg) |
+| [images/07.jpg](images/07.jpg) | ​柳公权《玄秘塔碑》“賜”字。 | 柳公权 | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E7%8E%84%E7%A7%98%E5%A1%94%E7%A2%91_%E8%B3%9C.jpg) |
+
+- `images/` は元の画像の解像度のままです。台・色見本・定規の写った撮影は作品の部分を切り抜き、meta.json の rect に元の画像のどこかを書いています。`thumbs/` は幅 500px のサムネイルです。
+
+## 複製本 (国立国会図書館デジタルコレクション)
+
+戦前などに出た複製本のうち、この作品の面です (表紙・奥付・解説や、同じ本に入っているほかの作品の面は入れていません)。画像は、コマから作品の部分を切り抜いて、向きを立てたものです。meta.json の rect は、元のコマ (原寸) のどこを切り抜いたか、rotate は切り抜いたあとに回した向き (時計回りの度数) です。
+
+| フォルダ | 本 | 刊行年 | コマ数 | 出典 |
+|---|---|---|---|---|
+| [ndl/852279/](ndl/852279/) | 玄秘塔碑 | 1879 | 40 | [国立国会図書館デジタルコレクション](https://dl.ndl.go.jp/pid/852279) |
+| [ndl/852707/](ndl/852707/) | 真書玄秘塔碑.甲 | 1876 | 20 | [国立国会図書館デジタルコレクション](https://dl.ndl.go.jp/pid/852707) |
+| [ndl/852708/](ndl/852708/) | 真書玄秘塔碑.乙 | 1876 | 20 | [国立国会図書館デジタルコレクション](https://dl.ndl.go.jp/pid/852708) |
+
+- `ndl/<番号>/images/` は、コマの原寸から作品の部分を切り抜いたもの (縮めていません)、`thumbs/` は幅 500px のサムネイルです。切り抜く前のコマは、出典のページから取れます。
+
+## 字の切り抜き (glyphs/)
+
+本の頁から、字を一字ずつ切り抜いたものです (1229 字)。`glyphs/glyphs.json` に、字ごとの字・書体・元の頁・切り抜いた範囲・元の画像 (IIIF) の URL をまとめています。
+
+**字はすべて候補です。** 本文を頁の字の並びに順に当て、字の枠は自動で割り出したもので、一字ずつは確かめていません。ずれ・読みの誤りがあれば issue で知らせてください。
+
+| 元の本 | 書体 | 字数 | 所蔵 | 出典 |
+|---|---|---|---|---|
+| 玄秘塔碑 (1879 年の刊本) | 楷書 1229 | 1229 | 国立国会図書館 | [元の本](https://dl.ndl.go.jp/pid/852279) |
+
+- 切り抜きは、元の頁の原寸のままです (縮めていません)。横倒しに撮られた頁の字は、立てて置いています。
+
+- `meta.json` に、画像ごとの出典・作者・権利・元の画像の URL をまとめています。
+
+## 権利
+
+画像は、出典のページでパブリックドメイン (または CC0) とされているものだけです。
+国立国会図書館の本は、国立国会図書館デジタルコレクションで「インターネット公開 (保護期間満了)」とされているものです。
+このリポジトリは [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.ja) です (LICENSE)。
+使うときに「墨海」と、画像の所蔵先・出典を書いていただけると助かります。
+
+## 誤りを見つけたら
+
+別の作品の画像が入っている、字の読みや枠がずれている、権利の表示が違う、などに気づいたら、issue で知らせてください。
+
+ほかの作品の画像は [github.com/boku-kai](https://github.com/boku-kai) にあります。
